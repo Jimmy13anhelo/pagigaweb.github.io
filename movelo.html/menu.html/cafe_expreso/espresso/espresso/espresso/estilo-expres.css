@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #0b0b10;
+    overflow: hidden;
+}
+
+.galeria-contenedor {
+    display: flex; /* Mantiene las fotos en fila */
+    width: 95vw;
+    max-width: 1200px;
+    height: 500px;
+    gap: 15px;
+}
+
+.tarjeta {
+    position: relative;
+    flex: 1; /* Todas iguales al inicio */
+    border-radius: 20px;
+    background-size: cover;
+    background-position: center;
+    transition: flex 0.7s cubic-bezier(0.25, 1, 0.5, 1);
+    cursor: pointer;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* EFECTO: Se estira al pasar el mouse */
+.tarjeta:hover {
+    flex: 5; 
+}
+
+.tarjeta .contenido {
+    padding: 30px;
+    width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.9) 30%, transparent 100%);
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.4s;
+    color: white;
+}
+
+.tarjeta:hover .contenido {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.contenido h2 { color: #f39c12; margin-bottom: 5px; }
+.contenido a { color: white; text-decoration: none; font-weight: bold; border: 1px solid white; padding: 5px 10px; border-radius: 5px; font-size: 0.8rem; }
+
+.btn-volver {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: white;
+    text-decoration: none;
+    background: rgba(255,255,255,0.1);
+    padding: 10px 20px;
+    border-radius: 50px;
+}

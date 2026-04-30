@@ -1,0 +1,220 @@
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #0b0b0b; /* Fondo exterior oscuro */
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.contenedor-principal {
+    background-color: #d9e1e8; /* El gris de tu captura */
+    width: 100%;
+    max-width: 850px;
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* CAJAS NARANJAS (Header y Nav) */
+.caja-estilo {
+    background-color: #f7941d;
+    border: 2px solid #d35400;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+/* AJUSTE DEL LOGO PARA QUE ENCAJE PERFECTO */
+header {
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    gap: 15px;
+}
+
+.logo-circular {
+    width: 65px;
+    height: 65px;
+    background-color: white;
+    border-radius: 50%;
+    border: 2px solid #3e2723;
+    overflow: hidden; /* Corta la imagen en círculo */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ajusta la imagen a la caja sin estirarla */
+}
+
+.texto-header h1 {
+    font-size: 1.4rem;
+    color: #212121;
+}
+
+.texto-header p {
+    font-size: 0.85rem;
+    color: #3e2723;
+    font-style: italic;
+}
+
+/* NAVEGACIÓN COMPACTA */
+nav {
+    padding: 10px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 0.9rem;
+}
+
+/* BLOQUE CENTRAL CON MEDIDAS DE TU CAPTURA */
+.bloque-central {
+    display: flex;
+    gap: 15px;
+}
+
+.caja-imagen {
+    width: 306px;  /* Medida exacta de tu inspector */
+    height: 256px; /* Medida exacta de tu inspector */
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    border: 3px solid #fff;
+}
+
+.caja-imagen img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.etiqueta-imagen {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: rgba(0,0,0,0.6);
+    color: white;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.75rem;
+}
+
+/* PANEL LATERAL CELESTE */
+.panel-lateral {
+    flex: 1;
+    background-color: #00bcd4;
+    padding: 20px;
+    border-radius: 15px;
+    color: white;
+    border: 2px solid #0097a7;
+    height: fit-content;
+}
+
+.buscador-grupo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.buscador-grupo input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+.buscador-grupo button {
+    padding: 10px;
+    background-color: #212121;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.info-extra {
+    margin-top: 15px;
+    font-size: 0.8rem;
+    line-height: 1.6;
+}
+/* --- ESTILOS DE LA GALERÍA --- */
+.gallery-container {
+    padding: 40px 5%;
+    background-color: #fdfaf7; /* Fondo crema suave */
+}
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    flex: 0 1 250px; /* Ancho base para que entren 4 por fila */
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #d4a373; /* Borde color café al pasar el mouse */
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #3d2b1f; /* Marrón oscuro */
+    font-size: 1.25rem;
+}
+
+.card p {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.btn-card {
+    padding: 8px 18px;
+    background-color: #8b5e3c; /* Color café tostado */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn-card:hover {
+    background-color: #3d2b1f;
+}
+footer {
+    text-align: center;
+    margin-top: 20px;
+    color: #666;
+    font-size: 0.75rem;
+}
